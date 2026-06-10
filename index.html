@@ -130,7 +130,7 @@ function canComplete(p){ return allChecked(p) && p.day <= TOTAL && !p.done; }
 
 function toggle(idx, rid){
   const p = state.people[idx];
-  if(p.lastCompleted === todayStr() || p.done) return;
+  if(p.done) return;
   p.checks[rid] = !p.checks[rid];
   save(); render();
 }
