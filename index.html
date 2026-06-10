@@ -126,7 +126,7 @@ function rollDay(p){
   if(p.checksDate !== today){ p.checks = {}; p.checksDate = today; }
 }
 function allChecked(p){ return RULES.every(r => p.checks[r.id]); }
-function canComplete(p){ return allChecked(p) && p.lastCompleted !== todayStr() && p.day <= TOTAL && !p.done; }
+function canComplete(p){ return allChecked(p) && p.day <= TOTAL && !p.done; }
 
 function toggle(idx, rid){
   const p = state.people[idx];
